@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - Forge-Gym-0.3.0-GitHub-Pages.zip
+      - Forge-Gym-0.4.0-GitHub-Pages.zip
       - .github/workflows/forge-gym-pages.yml
   workflow_dispatch:
 
@@ -23,7 +23,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Preparar archivos web
         run: |
-          unzip -q Forge-Gym-0.3.0-GitHub-Pages.zip -d site
+          unzip -q Forge-Gym-0.4.0-GitHub-Pages.zip -d site
           test -f site/index.html
           test -d site/_expo
       - uses: actions/upload-pages-artifact@v4
